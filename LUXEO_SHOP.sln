@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LUXEO_SHOP", "LUXEO_SHOP\LUXEO_SHOP.csproj", "{F58CE0C8-7397-4B20-B986-1C7D0B149DBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F58CE0C8-7397-4B20-B986-1C7D0B149DBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F58CE0C8-7397-4B20-B986-1C7D0B149DBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F58CE0C8-7397-4B20-B986-1C7D0B149DBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F58CE0C8-7397-4B20-B986-1C7D0B149DBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E407476-59ED-4C82-9F12-A4BF9EB0F089}
+	EndGlobalSection
+EndGlobal
